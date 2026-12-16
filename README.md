@@ -242,3 +242,8 @@ Developed as an end-to-end machine learning and business intelligence portfolio 
 
 
 
+## Live Demo
+
+[Launch RetailIQ](https://sidxxo-retailiq-dashboardapp-ek02xl.streamlit.app)
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sidxxo-retailiq-dashboardapp-ek02xl.streamlit.app)
